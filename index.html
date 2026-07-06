@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conexões Humanas: Empatia e Cooperação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="hero-banner">
+        <h1>Empatia & Cooperação</h1>
+        <p>Os pilares para a construção de um futuro coletivo mais justo e humano.</p>
+    </div>
+
+    <div class="grid-container">
+        
+        <div class="card">
+            <p class="card-title">O que é Empatia?</p>
+            <p>É a habilidade de enxergar o mundo através dos olhos do outro. Vai além da simpatia: exige escuta real, ausência de julgamentos e o desejo genuíno de compreender a dor ou a alegria de quem está ao nosso lado.</p>
+        </div>
+
+        <div class="card">
+            <p class="card-title">O que é Cooperação?</p>
+            <p>É a empatia em movimento. Quando entendemos as necessidades do próximo, unimos forças para agir. Cooperar significa somar talentos individuais para resolver problemas que ninguém conseguiria solucionar sozinho.</p>
+        </div>
+
+    </div>
+
+    <div class="list-section">
+        <p class="section-title">Como esses valores transformam o cotidiano?</p>
+        <ul>
+            <li><strong>Fortalecimento de vínculos:</strong> Relações baseadas na confiança mútua e no diálogo aberto.</li>
+            <li><strong>Ambientes saudáveis:</strong> Redução de conflitos em escolas, lares e locais de trabalho.</li>
+            <li><strong>Resolução de problemas:</strong> Soluções criativas que beneficiam o coletivo, não apenas indivíduos isolados.</li>
+        </ul>
+    </div>
+
+    <div class="footer-bar">
+        <p>Reflexão sobre o impacto social das nossas ações. Explore mais perspectivas no <a href="https://pt.wikipedia.org/wiki/Coopera%C3%A7%C3%A3o" target="_blank">Portal da Cooperação</a>.</p>
+    </div>
+
+</body>
+</html>
+/* Configurações Globais */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #fcf8f5; /* Tom areia bem claro e confortável */
+    color: #4a3f35; /* Marrom escuro para melhor legibilidade */
+    margin: 0;
+    padding: 0;
+}
+
+/* Banner de Destaque Superior */
+.hero-banner {
+    background-color: #e28743; /* Tom caloroso de terracota */
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero-banner h1 {
+    font-size: 3rem;
+    margin: 0 0 10px 0;
+    letter-spacing: -1px;
+}
+
+.hero-banner p {
+    font-size: 1.3rem;
+    margin: 0;
+    opacity: 0.9;
+}
+
+/* Container para a estrutura em colunas */
+.grid-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 30px;
+}
+
+/* Estilização dos Cards */
+.card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    flex: 1;
+    box-shadow: 0 6px 18px rgba(74, 63, 53, 0.06);
+    border-top: 5px solid #e28743;
+}
+
+.card-title {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #e28743;
+    margin-top: 0;
+}
+
+.card p {
+    line-height: 1.6;
+    font-size: 1.05rem;
+    text-align: left;
+}
+
+/* Seção da Lista Inferior */
+.list-section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.list-section ul {
+    list-style-type: none; /* Remove as bolinhas padrão */
+    padding: 0;
+}
+
+.list-section li {
+    background-color: #f1e3d3; /* Fundo suave para destacar cada item */
+    margin-bottom: 12px;
+    padding: 15px 20px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    border-left: 4px solid #76b5c5; /* Detalhe lateral em tom azulado */
+}
+
+/* Barra de Rodapé */
+.footer-bar {
+    background-color: #4a3f35;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 60px;
+}
+
+.footer-bar p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+/* Links obrigatórios */
+.footer-bar a {
+    color: #76b5c5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer-bar a:hover {
+    text-decoration: underline;
+}
+
+/* Responsividade simples para telas de celular */
+@media (max-width: 768px) {
+    .grid-container {
+        flex-direction: column;
+    }
+    .hero-banner h1 {
+        font-size: 2.2rem;
+    }
+}
